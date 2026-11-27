@@ -22,3 +22,23 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+/week03-swing-gui/activity1-first-window/FirstSwingApp/nbproject/private/
+/week03-swing-gui/activity1-first-window/FirstSwingApp/build/
+/week03-swing-gui/activity2-basic-components/ComponentShowcase/nbproject/private/
+/week03-swing-gui/activity2-basic-components/ComponentShowcase/build/
+/week03-swing-gui/activity2-basic-components/LayoutDemos/nbproject/private/
+/week03-swing-gui/activity3-layout-managers/LayoutDemos/nbproject/private/
+/week03-swing-gui/activity4-edt-rule/EDTDemo/nbproject/private/
+/week03-swing-gui/activity4-edt-rule/EDTDemo/build/
+/week03-swing-gui/activity4-edt-rule/StudentPortal/nbproject/private/
+/week03-swing-gui/activity5-complete-mockup/StudentPortal/nbproject/private/
+/week03-swing-gui/activity5-complete-mockup/StudentPortal/build/
+/week04-event-handling/activity5-interactive-form/RegistrationForm/nbproject/private/
+week04-event-handling/activity5-interactive-form/build/
+week04-event-handling/activity5-interactive-form/dist/
+week04-event-handling/activity5-interactive-form/nbproject/private/
+/week06-javafx/ProgrammaticDemo/target/
+/week07-javafx-events/week07-javafx-events/target/
+/week06-javafx/target/
+/week08-javafx-bindings/week08-javafx-bindings/target/
+/week09-async-javafx/week09-async-javafx/target/
